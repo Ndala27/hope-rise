@@ -1,5 +1,5 @@
-import './App.css'
-import Header from './Components/Header/header'
+import './App.css';
+import Header from './Components/Header/header';
 import { Link } from 'react-router-dom';
 import { BsArrowUpRight } from "react-icons/bs";
 import { FiUser } from 'react-icons/fi';
